@@ -5,21 +5,6 @@
       "pair": "AUDUSD",
       "arah": "SELL",
       "bar": "2026-11-27 23:00:00+00:00"
-    },
-    {
-      "pair": "EURCAD",
-      "arah": "SELL",
-      "bar": "2026-11-27 22:00:00+00:00"
-    },
-    {
-      "pair": "AUDUSD",
-      "arah": "SELL",
-      "bar": "2026-11-27 22:00:00+00:00"
-    },
-    {
-      "pair": "GBPUSD",
-      "arah": "SELL",
-      "bar": "2026-11-27 22:00:00+00:00"
     }
   ],
   "cooldown_terakhir": {
