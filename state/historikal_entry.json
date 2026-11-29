@@ -2,19 +2,14 @@
   "aktif": [],
   "tercatat": [
     {
-      "pair": "NZDUSD",
-      "arah": "SELL",
-      "bar": "2026-11-27 21:00:00+00:00"
-    },
-    {
-      "pair": "EURCAD",
-      "arah": "SELL",
-      "bar": "2026-11-27 22:00:00+00:00"
-    },
-    {
       "pair": "GBPUSD",
       "arah": "SELL",
       "bar": "2026-11-27 22:00:00+00:00"
+    },
+    {
+      "pair": "NZDUSD",
+      "arah": "SELL",
+      "bar": "2026-11-27 21:00:00+00:00"
     },
     {
       "pair": "AUDUSD",
@@ -23,6 +18,11 @@
     },
     {
       "pair": "AUDUSD",
+      "arah": "SELL",
+      "bar": "2026-11-27 22:00:00+00:00"
+    },
+    {
+      "pair": "EURCAD",
       "arah": "SELL",
       "bar": "2026-11-27 22:00:00+00:00"
     },
