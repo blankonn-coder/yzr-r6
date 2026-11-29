@@ -2,14 +2,9 @@
   "aktif": [],
   "tercatat": [
     {
-      "pair": "AUDUSD",
-      "arah": "SELL",
+      "pair": "EURAUD",
+      "arah": "BUY",
       "bar": "2026-11-27 16:00:00+00:00"
-    },
-    {
-      "pair": "EURCAD",
-      "arah": "SELL",
-      "bar": "2026-11-27 17:00:00+00:00"
     },
     {
       "pair": "USDCAD",
@@ -17,9 +12,24 @@
       "bar": "2026-11-27 14:00:00+00:00"
     },
     {
+      "pair": "GBPUSD",
+      "arah": "BUY",
+      "bar": "2026-11-27 16:00:00+00:00"
+    },
+    {
       "pair": "NZDUSD",
       "arah": "SELL",
       "bar": "2026-11-27 21:00:00+00:00"
+    },
+    {
+      "pair": "EURCAD",
+      "arah": "SELL",
+      "bar": "2026-11-27 22:00:00+00:00"
+    },
+    {
+      "pair": "EURCAD",
+      "arah": "SELL",
+      "bar": "2026-11-27 17:00:00+00:00"
     },
     {
       "pair": "NZDUSD",
@@ -27,9 +37,9 @@
       "bar": "2026-11-27 16:00:00+00:00"
     },
     {
-      "pair": "EURCAD",
+      "pair": "AUDUSD",
       "arah": "SELL",
-      "bar": "2026-11-27 22:00:00+00:00"
+      "bar": "2026-11-27 16:00:00+00:00"
     },
     {
       "pair": "AUDUSD",
@@ -47,7 +57,7 @@
       "bar": "2026-11-27 22:00:00+00:00"
     },
     {
-      "pair": "EURCAD",
+      "pair": "EURAUD",
       "arah": "SELL",
       "bar": "2026-11-27 16:00:00+00:00"
     },
@@ -57,29 +67,19 @@
       "bar": "2026-11-27 18:00:00+00:00"
     },
     {
-      "pair": "GBPUSD",
-      "arah": "BUY",
-      "bar": "2026-11-27 16:00:00+00:00"
-    },
-    {
-      "pair": "EURAUD",
+      "pair": "AUDUSD",
       "arah": "SELL",
-      "bar": "2026-11-27 16:00:00+00:00"
+      "bar": "2026-11-27 22:00:00+00:00"
     },
     {
-      "pair": "EURAUD",
-      "arah": "BUY",
+      "pair": "EURCAD",
+      "arah": "SELL",
       "bar": "2026-11-27 16:00:00+00:00"
     },
     {
       "pair": "GBPUSD",
       "arah": "SELL",
       "bar": "2026-11-27 21:00:00+00:00"
-    },
-    {
-      "pair": "AUDUSD",
-      "arah": "SELL",
-      "bar": "2026-11-27 22:00:00+00:00"
     }
   ],
   "cooldown_terakhir": {
