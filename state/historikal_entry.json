@@ -2,22 +2,12 @@
   "aktif": [],
   "tercatat": [
     {
-      "pair": "GBPUSD",
+      "pair": "AUDUSD",
       "arah": "SELL",
-      "bar": "2026-11-27 21:00:00+00:00"
+      "bar": "2026-11-27 22:00:00+00:00"
     },
     {
-      "pair": "USDCAD",
-      "arah": "SELL",
-      "bar": "2026-11-27 18:00:00+00:00"
-    },
-    {
-      "pair": "NZDUSD",
-      "arah": "SELL",
-      "bar": "2026-11-27 21:00:00+00:00"
-    },
-    {
-      "pair": "GBPUSD",
+      "pair": "EURCAD",
       "arah": "SELL",
       "bar": "2026-11-27 22:00:00+00:00"
     },
@@ -27,19 +17,24 @@
       "bar": "2026-11-27 23:00:00+00:00"
     },
     {
-      "pair": "EURCAD",
+      "pair": "GBPUSD",
       "arah": "SELL",
       "bar": "2026-11-27 22:00:00+00:00"
     },
     {
-      "pair": "AUDUSD",
+      "pair": "USDCAD",
       "arah": "SELL",
-      "bar": "2026-11-27 22:00:00+00:00"
+      "bar": "2026-11-27 18:00:00+00:00"
     },
     {
-      "pair": "EURCAD",
+      "pair": "GBPUSD",
       "arah": "SELL",
-      "bar": "2026-11-27 17:00:00+00:00"
+      "bar": "2026-11-27 21:00:00+00:00"
+    },
+    {
+      "pair": "NZDUSD",
+      "arah": "SELL",
+      "bar": "2026-11-27 21:00:00+00:00"
     }
   ],
   "cooldown_terakhir": {
