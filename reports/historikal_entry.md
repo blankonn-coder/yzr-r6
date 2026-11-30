@@ -2,7 +2,7 @@
 
 | Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURGBP | 2026-11-30 18:00:00+00:00 | 0.8346 | 0.83433 | support | lemah | BUY | searah OS/OB | 10.0 | 10 | 26.0 |
+| EURGBP | 2026-11-30 18:00:00+00:00 | 0.83472 | 0.83433 | support | lemah | BUY | searah OS/OB | 10.0 | 10 | 24.8 |
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
