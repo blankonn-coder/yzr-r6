@@ -1,23 +1,6 @@
 {
   "aktif": [
     {
-      "pair": "AUDUSD",
-      "arah": "SELL",
-      "tipe": "support",
-      "lvl": 0.66317,
-      "entry": 0.66375,
-      "sl": 0.66675,
-      "tp": 0.66275,
-      "sl_pip": 30.0,
-      "mulai": "2026-11-30T02:15:39.613094+00:00",
-      "cek": 23,
-      "bar_sumber": "2026-11-30 02:00:00+00:00",
-      "bar_terakhir": "2026-11-30 08:00:00+00:00",
-      "harga_terakhir": 0.66309,
-      "mfe": 6.6,
-      "mae": 9.7
-    },
-    {
       "pair": "EURCAD",
       "arah": "SELL",
       "tipe": "support",
@@ -27,7 +10,7 @@
       "tp": 1.55566,
       "sl_pip": 30.0,
       "mulai": "2026-11-30T04:15:41.044260+00:00",
-      "cek": 15,
+      "cek": 16,
       "bar_sumber": "2026-11-30 04:00:00+00:00",
       "bar_terakhir": "2026-11-30 08:00:00+00:00",
       "harga_terakhir": 1.5573,
@@ -44,29 +27,12 @@
       "tp": 0.83543,
       "sl_pip": 10.0,
       "mulai": "2026-11-30T05:01:04.137847+00:00",
-      "cek": 12,
+      "cek": 13,
       "bar_sumber": "2026-11-30 05:00:00+00:00",
       "bar_terakhir": "2026-11-30 08:00:00+00:00",
       "harga_terakhir": 0.83497,
       "mfe": 5.4,
       "mae": 0.7
-    },
-    {
-      "pair": "USDCAD",
-      "arah": "SELL",
-      "tipe": "resisten",
-      "lvl": 1.42617,
-      "entry": 1.42585,
-      "sl": 1.42685,
-      "tp": 1.42485,
-      "sl_pip": 10.0,
-      "mulai": "2026-11-30T06:15:39.166552+00:00",
-      "cek": 7,
-      "bar_sumber": "2026-11-30 06:00:00+00:00",
-      "bar_terakhir": "2026-11-30 07:00:00+00:00",
-      "harga_terakhir": 1.4259,
-      "mfe": 0.0,
-      "mae": 0.5
     },
     {
       "pair": "EURJPY",
@@ -78,49 +44,83 @@
       "tp": 174.219,
       "sl_pip": 30.0,
       "mulai": "2026-11-30T06:30:49.764172+00:00",
-      "cek": 6,
+      "cek": 7,
       "bar_sumber": "2026-11-30 06:00:00+00:00",
       "bar_terakhir": "2026-11-30 08:00:00+00:00",
       "harga_terakhir": 174.244,
       "mfe": 7.5,
       "mae": 0.0
+    },
+    {
+      "pair": "AUDUSD",
+      "arah": "SELL",
+      "tipe": "support",
+      "lvl": 0.66317,
+      "entry": 0.66331,
+      "sl": 0.66631,
+      "tp": 0.66231,
+      "sl_pip": 30.0,
+      "mulai": "2026-11-30T08:15:41.730120+00:00",
+      "cek": 0,
+      "bar_sumber": "2026-11-30 08:00:00+00:00",
+      "bar_terakhir": "2026-11-30 08:00:00+00:00",
+      "harga_terakhir": 0.66331,
+      "mfe": 0.0,
+      "mae": 0.0
+    },
+    {
+      "pair": "USDCAD",
+      "arah": "SELL",
+      "tipe": "resisten",
+      "lvl": 1.42617,
+      "entry": 1.42618,
+      "sl": 1.42718,
+      "tp": 1.42518,
+      "sl_pip": 10.0,
+      "mulai": "2026-11-30T08:15:41.730120+00:00",
+      "cek": 0,
+      "bar_sumber": "2026-11-30 08:00:00+00:00",
+      "bar_terakhir": "2026-11-30 08:00:00+00:00",
+      "harga_terakhir": 1.42618,
+      "mfe": 0.0,
+      "mae": 0.0
     }
   ],
   "tercatat": [
-    {
-      "pair": "USDCAD",
-      "arah": "SELL",
-      "bar": "2026-11-30 02:00:00+00:00"
-    },
-    {
-      "pair": "USDCHF",
-      "arah": "BUY",
-      "bar": "2026-11-30 00:00:00+00:00"
-    },
-    {
-      "pair": "USDCAD",
-      "arah": "SELL",
-      "bar": "2026-11-30 06:00:00+00:00"
-    },
     {
       "pair": "EURJPY",
       "arah": "SELL",
       "bar": "2026-11-30 06:00:00+00:00"
     },
     {
-      "pair": "AUDUSD",
+      "pair": "USDCAD",
       "arah": "SELL",
       "bar": "2026-11-30 02:00:00+00:00"
     },
     {
-      "pair": "EURGBP",
-      "arah": "BUY",
-      "bar": "2026-11-30 05:00:00+00:00"
+      "pair": "EURCAD",
+      "arah": "SELL",
+      "bar": "2026-11-30 04:00:00+00:00"
     },
     {
-      "pair": "EURGBP",
+      "pair": "EURJPY",
       "arah": "SELL",
+      "bar": "2026-11-30 00:00:00+00:00"
+    },
+    {
+      "pair": "USDCAD",
+      "arah": "BUY",
       "bar": "2026-11-30 01:00:00+00:00"
+    },
+    {
+      "pair": "USDCAD",
+      "arah": "SELL",
+      "bar": "2026-11-30 08:00:00+00:00"
+    },
+    {
+      "pair": "GBPUSD",
+      "arah": "SELL",
+      "bar": "2026-11-30 04:00:00+00:00"
     },
     {
       "pair": "USDCHF",
@@ -128,8 +128,8 @@
       "bar": "2026-11-30 05:00:00+00:00"
     },
     {
-      "pair": "USDCAD",
-      "arah": "SELL",
+      "pair": "USDCHF",
+      "arah": "BUY",
       "bar": "2026-11-30 00:00:00+00:00"
     },
     {
@@ -138,29 +138,39 @@
       "bar": "2026-11-30 00:00:00+00:00"
     },
     {
-      "pair": "GBPUSD",
-      "arah": "SELL",
-      "bar": "2026-11-30 04:00:00+00:00"
-    },
-    {
       "pair": "NZDUSD",
       "arah": "SELL",
       "bar": "2026-11-30 00:00:00+00:00"
     },
     {
-      "pair": "USDCAD",
-      "arah": "BUY",
+      "pair": "EURGBP",
+      "arah": "SELL",
       "bar": "2026-11-30 01:00:00+00:00"
     },
     {
-      "pair": "EURJPY",
+      "pair": "AUDUSD",
+      "arah": "SELL",
+      "bar": "2026-11-30 02:00:00+00:00"
+    },
+    {
+      "pair": "USDCAD",
+      "arah": "SELL",
+      "bar": "2026-11-30 06:00:00+00:00"
+    },
+    {
+      "pair": "EURGBP",
+      "arah": "BUY",
+      "bar": "2026-11-30 05:00:00+00:00"
+    },
+    {
+      "pair": "USDCAD",
       "arah": "SELL",
       "bar": "2026-11-30 00:00:00+00:00"
     },
     {
-      "pair": "EURCAD",
+      "pair": "AUDUSD",
       "arah": "SELL",
-      "bar": "2026-11-30 04:00:00+00:00"
+      "bar": "2026-11-30 08:00:00+00:00"
     }
   ],
   "cooldown_terakhir": {
