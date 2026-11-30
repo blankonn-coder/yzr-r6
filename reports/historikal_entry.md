@@ -2,8 +2,8 @@
 
 | Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURCAD | 2026-11-30 10:00:00+00:00 | 1.55672 | 1.55644 | support | lemah | BUY | netral | 10.0 | 10 | 60.0 |
-| EURGBP | 2026-11-30 10:00:00+00:00 | 0.8346 | 0.83433 | support | lemah | BUY | netral | 10.0 | 10 | 26.0 |
+| EURCAD | 2026-11-30 10:00:00+00:00 | 1.55681 | 1.55644 | support | lemah | BUY | netral | 10.0 | 10 | 60.0 |
+| EURGBP | 2026-11-30 10:00:00+00:00 | 0.83473 | 0.83433 | support | lemah | BUY | netral | 10.0 | 10 | 24.7 |
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
