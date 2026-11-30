@@ -1,11 +1,12 @@
 # Historikal Entry 1 jam (belum tervalidasi, historikal entry)
 
-Tidak ada pair yang menyentuh level kemarin pada jam terakhir.
+| Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EURCAD | 2026-11-30 13:00:00+00:00 | 1.55621 | 1.55644 | support | lemah | BUY | netral | 10.0 | 10 | 60.0 |
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
 - EURAUD: tidak ada sentuhan
-- EURCAD: tidak ada sentuhan
 - EURGBP: tidak ada sentuhan
 - EURJPY: tidak ada sentuhan
 - EURNZD: tidak ada sentuhan
