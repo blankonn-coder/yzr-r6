@@ -2,11 +2,10 @@
 
 | Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURAUD | 2026-12-01 07:00:00+00:00 | 1.64285 | 1.6421 | support | kuat | SELL | netral | 30.0 | 10 | 10.0 |
-| USDCAD | 2026-12-01 07:00:00+00:00 | 1.42538 | 1.4248 | support | lemah | BUY | searah OS/OB | 10.0 | 10 | 38.2 |
+| AUDUSD | 2026-12-01 08:00:00+00:00 | 0.66485 | 0.66498 | resisten | kuat | BUY | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
 
 Pair lain tidak menyentuh level kemarin:
-- AUDUSD: tidak ada sentuhan
+- EURAUD: tidak ada sentuhan
 - EURCAD: tidak ada sentuhan
 - EURGBP: tidak ada sentuhan
 - EURJPY: tidak ada sentuhan
@@ -14,4 +13,5 @@ Pair lain tidak menyentuh level kemarin:
 - EURUSD: tidak ada sentuhan
 - GBPUSD: tidak ada sentuhan
 - NZDUSD: tidak ada sentuhan
+- USDCAD: tidak ada sentuhan
 - USDCHF: tidak ada sentuhan
