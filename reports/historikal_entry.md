@@ -2,9 +2,7 @@
 
 | Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURUSD | 2026-12-01 17:00:00+00:00 | 1.08613 | 1.08672 | support | lemah | BUY | netral | 10.0 | 10 | 60.0 |
-| GBPUSD | 2026-12-01 17:00:00+00:00 | 1.30157 | 1.30163 | support | lemah | BUY | searah OS/OB | 10.0 | 10 | 60.0 |
-| USDCAD | 2026-12-01 17:00:00+00:00 | 1.427 | 1.4248 | support | lemah | BUY | netral | 22.0 | 10 | 22.0 |
+| GBPUSD | 2026-12-01 18:00:00+00:00 | 1.30168 | 1.30163 | support | lemah | BUY | searah OS/OB | 10.0 | 10 | 60.0 |
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
@@ -13,5 +11,7 @@ Pair lain tidak menyentuh level kemarin:
 - EURGBP: tidak ada sentuhan
 - EURJPY: tidak ada sentuhan
 - EURNZD: tidak ada sentuhan
+- EURUSD: tidak ada sentuhan
 - NZDUSD: tidak ada sentuhan
+- USDCAD: tidak ada sentuhan
 - USDCHF: tidak ada sentuhan
