@@ -2,9 +2,8 @@
 
 | Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AUDUSD | 2026-12-01 14:00:00+00:00 | 0.66503 | 0.66498 | resisten | kuat | BUY | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
-| EURGBP | 2026-12-01 14:00:00+00:00 | 0.83577 | 0.836 | resisten | lemah | SELL | searah OS/OB | 10.0 | 10 | 20.4 |
-| USDCHF | 2026-12-01 13:00:00+00:00 | 0.84415 | 0.84316 | resisten | lemah | SELL | searah OS/OB | 10.0 | 10 | 60.0 |
+| AUDUSD | 2026-12-01 14:00:00+00:00 | 0.66454 | 0.66498 | resisten | kuat | BUY | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
+| EURGBP | 2026-12-01 14:00:00+00:00 | 0.83529 | 0.836 | resisten | lemah | SELL | netral | 10.0 | 10 | 15.6 |
 
 Pair lain tidak menyentuh level kemarin:
 - EURAUD: tidak ada sentuhan
@@ -15,3 +14,4 @@ Pair lain tidak menyentuh level kemarin:
 - GBPUSD: tidak ada sentuhan
 - NZDUSD: tidak ada sentuhan
 - USDCAD: tidak ada sentuhan
+- USDCHF: tidak ada sentuhan
