@@ -2,8 +2,8 @@
 
 | Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURJPY | 2026-12-01 12:00:00+00:00 | 174.451 | 174.53 | resisten | kuat | BUY | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
-| USDCAD | 2026-12-01 12:00:00+00:00 | 1.4254 | 1.4248 | support | kuat | SELL | netral | 30.0 | 10 | 10.0 |
+| EURJPY | 2026-12-01 12:00:00+00:00 | 174.504 | 174.53 | resisten | kuat | BUY | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
+| USDCAD | 2026-12-01 12:00:00+00:00 | 1.42601 | 1.4248 | support | lemah | BUY | netral | 12.1 | 10 | 31.9 |
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
