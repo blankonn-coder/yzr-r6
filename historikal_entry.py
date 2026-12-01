@@ -159,6 +159,7 @@ def buka(state, sent, now):
         tp = entry + pip * HE_TP_PEMANTAUAN if buy else entry - pip * HE_TP_PEMANTAUAN
         state["aktif"].append({
             "pair": pair, "arah": r["arah"], "tipe": r["tipe"], "lvl": r["lvl"],
+            "tren": r["tren"], "label": r["label"],
             "entry": round(entry, dec), "sl": round(sl, dec), "tp": round(tp, dec),
             "sl_pip": r["sl_pip"], "mulai": now.isoformat(), "cek": 0,
             "bar_sumber": bar, "bar_terakhir": bar, "harga_terakhir": round(entry, dec),
