@@ -2,9 +2,9 @@
 
 | Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURGBP | 2026-12-01 22:00:00+00:00 | 0.8341 | 0.83373 | support | lemah | BUY | searah OS/OB | 10.0 | 10 | 19.0 |
-| EURJPY | 2026-12-01 22:00:00+00:00 | 174.535 | 174.53 | resisten | kuat | BUY | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
-| GBPUSD | 2026-12-01 22:00:00+00:00 | 1.30154 | 1.30163 | support | kuat | SELL | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
+| EURGBP | 2026-12-01 22:00:00+00:00 | 0.83425 | 0.83373 | support | lemah | BUY | searah OS/OB | 10.0 | 10 | 17.5 |
+| EURJPY | 2026-12-01 22:00:00+00:00 | 174.61301 | 174.53 | resisten | kuat | BUY | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
+| GBPUSD | 2026-12-01 22:00:00+00:00 | 1.30152 | 1.30163 | support | kuat | SELL | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
