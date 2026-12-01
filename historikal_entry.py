@@ -20,7 +20,7 @@ import requests
 from config import (
     ER_HIST, ER_Q, ER_WIN, MAKS_CEK, MAKS_JAM, HE_COOLDOWN_JAM, OB_Q, OSC_HIST, OS_Q,
     PAIRS, PIP_TOUCH, SL_MAX, SL_MIN, TERCATAT_SIMPAN_JAM, TP_BASE, HE_TP_PEMANTAUAN,
-    HE_ARSIP, HE_REPORT, HE_STATE,
+    HE_ARSIP, HE_REPORT, HE_STATE, HE_MAKS_PER_LEVEL,
 )
 
 STATE = HE_STATE
@@ -147,10 +147,14 @@ def buka(state, sent, now):
     atau bar sumbernya sudah pernah dicatat (mencegah alert ulang dari bar yang sama)."""
     aktif_keys = {(w["pair"], w["arah"]) for w in state["aktif"]}
     tercatat = {(t["pair"], t["arah"], t["bar"]) for t in state["tercatat"]}
+    lvl_count = state.setdefault("lvl_count", {})
     for r in sent:
         key = (r["pair"], r["arah"])
         bar = str(r["waktu"])
         if key in aktif_keys or (r["pair"], r["arah"], bar) in tercatat:
+            continue
+        lk = f"{r['pair']}|{r['lvl']}"
+        if r["pair"] in HE_MAKS_PER_LEVEL and lvl_count.get(lk, {}).get("n", 0) >= HE_MAKS_PER_LEVEL[r["pair"]]:
             continue
         pair, buy = r["pair"], r["arah"] == "BUY"
         pip, dec = _pip(pair), _desimal(pair)
@@ -167,8 +171,11 @@ def buka(state, sent, now):
         })
         aktif_keys.add(key)
         tercatat.add((pair, r["arah"], bar))
+        lvl_count.setdefault(lk, {"n": 0, "dari": now.isoformat()})["n"] += 1
     state["tercatat"] = [{"pair": p, "arah": a, "bar": b} for p, a, b in tercatat
                          if pd.Timestamp(b) >= pd.Timestamp(now) - pd.Timedelta(hours=TERCATAT_SIMPAN_JAM)]
+    state["lvl_count"] = {k: v for k, v in lvl_count.items()
+                          if pd.Timestamp(v["dari"]) >= pd.Timestamp(now) - pd.Timedelta(hours=TERCATAT_SIMPAN_JAM)}
     return state
 
 
