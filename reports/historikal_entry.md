@@ -2,7 +2,7 @@
 
 | Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURAUD | 2026-12-01 04:00:00+00:00 | 1.64102 | 1.6421 | support | kuat | SELL | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
+| EURAUD | 2026-12-01 04:00:00+00:00 | 1.64009 | 1.6421 | support | kuat | SELL | BERLAWANAN OS/OB (historikal entry) | 30.0 | 10 | 10.0 |
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
