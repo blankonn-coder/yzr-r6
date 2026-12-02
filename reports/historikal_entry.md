@@ -7,9 +7,9 @@ Pair lain tidak menyentuh level kemarin:
 - EURAUD: tidak ada sentuhan
 - EURCAD: tidak ada sentuhan
 - EURGBP: dilewati: label BERLAWANAN OS/OB (historikal entry), arah SELL, tren kuat
-- EURJPY: dilewati: label netral, arah SELL, tren lemah
+- EURJPY: tidak ada sentuhan
 - EURNZD: tidak ada sentuhan
-- EURUSD: tidak ada sentuhan
+- EURUSD: dilewati: label netral, arah BUY, tren lemah
 - GBPUSD: tidak ada sentuhan
 - NZDUSD: tidak ada sentuhan
 - USDCAD: tidak ada sentuhan

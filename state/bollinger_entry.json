@@ -31,10 +31,10 @@
    },
    "label": "netral",
    "bar_sinyal": "2026-12-02 11:00:00+00:00",
-   "bar_terakhir": "2026-12-02 14:00:00+00:00",
-   "harga_terakhir": 1.30268,
+   "bar_terakhir": "2026-12-02 15:00:00+00:00",
+   "harga_terakhir": 1.30242,
    "mulai": "2026-12-02T12:06:50.580907+00:00",
-   "cek": 3
+   "cek": 4
   }
  ],
  "kondisi": {
@@ -51,7 +51,7 @@
   "EURNZD|SELL": false,
   "EURUSD|BUY": false,
   "EURUSD|SELL": false,
-  "GBPUSD|BUY": true,
+  "GBPUSD|BUY": false,
   "GBPUSD|SELL": false,
   "NZDUSD|BUY": false,
   "NZDUSD|SELL": false,
