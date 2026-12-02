@@ -18,9 +18,9 @@ import pandas as pd
 import requests
 
 from config import (
-    ER_HIST, ER_Q, ER_WIN, MAKS_CEK, MAKS_JAM, HE_COOLDOWN_JAM, OB_Q, OSC_HIST, OS_Q,
+    BB_PERIOD, BB_STD, ER_HIST, ER_Q, ER_WIN, MAKS_CEK, MAKS_JAM, HE_COOLDOWN_JAM, OB_Q, OSC_HIST, OS_Q,
     PAIRS, PIP_TOUCH, SL_MAX, SL_MIN, TERCATAT_SIMPAN_JAM, TP_BASE, HE_TP_PEMANTAUAN,
-    HE_ARSIP, HE_REPORT, HE_STATE, HE_MAKS_PER_LEVEL,
+    HE_ARSIP, HE_REPORT, HE_STATE, HE_MAKS_PER_LEVEL, HE_HANYA_SEARAH,
 )
 
 STATE = HE_STATE
@@ -43,6 +43,12 @@ def analisa(pair, h):
     k = ((h.close-ll)/(hh-ll)*100).rolling(3).mean()
     os_ = k.iloc[-1] < k.shift(1).rolling(OSC_HIST, min_periods=100).quantile(OS_Q).iloc[-1]
     ob_ = k.iloc[-1] > k.shift(1).rolling(OSC_HIST, min_periods=100).quantile(OB_Q).iloc[-1]
+    mid = h.close.rolling(BB_PERIOD).mean()
+    sd = h.close.rolling(BB_PERIOD).std()
+    bb_up, bb_lo = mid + BB_STD*sd, mid - BB_STD*sd
+    rentang = bb_up.iloc[-1] - bb_lo.iloc[-1]
+    bb_pos = (last.close - bb_lo.iloc[-1]) / rentang if rentang > 0 else np.nan   # %B: 0 = band bawah, 1 = band atas
+    bb_lebar = rentang / pip
     t = PIP_TOUCH * pip
     sup = (last.low <= lo_k+t) and (last.high >= lo_k-t)
     res = (last.high >= hi_k-t) and (last.low <= hi_k+t)
@@ -62,10 +68,15 @@ def analisa(pair, h):
         label = "searah OS/OB"
     else:
         label = "netral"
+    if HE_HANYA_SEARAH and label != "searah OS/OB":
+        return dict(pair=pair, status=f"dilewati: label {label}, arah {arah}, tren {tren}",
+                    waktu=h.index[-1], arah=arah, label=label, tipe=tipe, tren=tren)
     return dict(pair=pair, status="SENTUH", waktu=h.index[-1], harga=round(last.close,5),
                 tipe=tipe, tren=tren, arah=arah, label=label,
                 sl_pip=round(sl_pip,1), tp_base=TP_BASE, tp_lawan=round(tp_lawan,1),
-                sl_level=round(lo_k if arah=="BUY" else hi_k,5), lvl=round(lo_k if sup else hi_k,5))
+                sl_level=round(lo_k if arah=="BUY" else hi_k,5), lvl=round(lo_k if sup else hi_k,5),
+                bb_pos=None if np.isnan(bb_pos) else round(float(bb_pos),2),
+                bb_lebar=None if np.isnan(bb_lebar) else round(float(bb_lebar),1))
 
 def tulis(hasil, out):
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
@@ -164,6 +175,7 @@ def buka(state, sent, now):
         state["aktif"].append({
             "pair": pair, "arah": r["arah"], "tipe": r["tipe"], "lvl": r["lvl"],
             "tren": r["tren"], "label": r["label"],
+            "bb_pos": r.get("bb_pos"), "bb_lebar": r.get("bb_lebar"),
             "entry": round(entry, dec), "sl": round(sl, dec), "tp": round(tp, dec),
             "sl_pip": r["sl_pip"], "mulai": now.isoformat(), "cek": 0,
             "bar_sumber": bar, "bar_terakhir": bar, "harga_terakhir": round(entry, dec),
