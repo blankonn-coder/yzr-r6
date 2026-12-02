@@ -1,6 +1,8 @@
 # Historikal Entry 1 jam (belum tervalidasi, historikal entry)
 
-Tidak ada pair yang menyentuh level kemarin pada jam terakhir.
+| Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
+|---|---|---|---|---|---|---|---|---|---|---|
+| GBPUSD | 2026-12-02 07:00:00+00:00 | 1.30134 | 1.30113 | support | kuat | SELL | netral | 30.0 | 10 | 10.0 |
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
@@ -10,7 +12,6 @@ Pair lain tidak menyentuh level kemarin:
 - EURJPY: tidak ada sentuhan
 - EURNZD: tidak ada sentuhan
 - EURUSD: tidak ada sentuhan
-- GBPUSD: tidak ada sentuhan
 - NZDUSD: tidak ada sentuhan
 - USDCAD: tidak ada sentuhan
 - USDCHF: tidak ada sentuhan
