@@ -1,0 +1,26 @@
+{
+ "aktif": [],
+ "kondisi": {
+  "AUDUSD|BUY": false,
+  "AUDUSD|SELL": false,
+  "EURAUD|SELL": false,
+  "EURCAD|BUY": false,
+  "EURCAD|SELL": false,
+  "EURGBP|BUY": false,
+  "EURGBP|SELL": false,
+  "EURJPY|BUY": false,
+  "EURJPY|SELL": false,
+  "EURNZD|BUY": false,
+  "EURNZD|SELL": false,
+  "EURUSD|BUY": false,
+  "EURUSD|SELL": false,
+  "GBPUSD|BUY": false,
+  "GBPUSD|SELL": false,
+  "NZDUSD|BUY": false,
+  "NZDUSD|SELL": false,
+  "USDCAD|BUY": false,
+  "USDCAD|SELL": false,
+  "USDCHF|BUY": false,
+  "USDCHF|SELL": false
+ }
+}
