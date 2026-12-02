@@ -36,6 +36,7 @@ HE_TP_PEMANTAUAN = 10          # TP pemantauan hasil (pip)
 TERCATAT_SIMPAN_JAM = 48     # riwayat bar sumber disimpan sekian jam
 HE_COOLDOWN_JAM = 6          # pair yang sudah dinotifikasi tidak dikirim ulang selama ini (jam)
 HE_MAKS_PER_LEVEL = {"USDCAD": 3, "EURAUD": 3}   # maks entry per pair+level (semua arah); pair lain tidak dibatasi
+HE_HANYA_SEARAH = True   # True: hanya entry searah OS/OB yang dikirim, dicatat, dan dipantau
 
 # ---------------- Bollinger Entry (filter) ----------------
 # Periode dan deviasi memakai BB_PERIOD dan BB_STD di atas.
