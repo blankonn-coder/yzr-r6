@@ -1,5 +1,42 @@
 {
- "aktif": [],
+ "aktif": [
+  {
+   "pair": "GBPUSD",
+   "arah": "BUY",
+   "entry": 1.30307,
+   "sl": 1.30085,
+   "tp_mingguan": 1.31412,
+   "sl_pip": 22.2,
+   "level_mingguan": [
+    1.30115,
+    1.31442
+   ],
+   "konfirmasi": {
+    "4H": "pantul",
+    "1H": "tembus"
+   },
+   "bb": {
+    "1D": {
+     "posisi": 0.18,
+     "lebar_pip": 584.3
+    },
+    "4H": {
+     "posisi": 0.3,
+     "lebar_pip": 148.4
+    },
+    "1H": {
+     "posisi": 1.4,
+     "lebar_pip": 14.9
+    }
+   },
+   "label": "netral",
+   "bar_sinyal": "2026-12-02 11:00:00+00:00",
+   "bar_terakhir": "2026-12-02 11:00:00+00:00",
+   "harga_terakhir": 1.30307,
+   "mulai": "2026-12-02T12:06:50.580907+00:00",
+   "cek": 0
+  }
+ ],
  "kondisi": {
   "AUDUSD|BUY": false,
   "AUDUSD|SELL": false,
@@ -14,7 +51,7 @@
   "EURNZD|SELL": false,
   "EURUSD|BUY": false,
   "EURUSD|SELL": false,
-  "GBPUSD|BUY": false,
+  "GBPUSD|BUY": true,
   "GBPUSD|SELL": false,
   "NZDUSD|BUY": false,
   "NZDUSD|SELL": false,
