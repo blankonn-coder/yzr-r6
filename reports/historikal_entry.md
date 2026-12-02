@@ -12,5 +12,5 @@ Pair lain tidak menyentuh level kemarin:
 - EURUSD: tidak ada sentuhan
 - GBPUSD: dilewati: label netral, arah BUY, tren lemah
 - NZDUSD: tidak ada sentuhan
-- USDCAD: dilewati: label BERLAWANAN OS/OB (historikal entry), arah SELL, tren kuat
+- USDCAD: dilewati: label netral, arah BUY, tren lemah
 - USDCHF: tidak ada sentuhan
