@@ -21,6 +21,7 @@
   "USDCAD|BUY": false,
   "USDCAD|SELL": false,
   "USDCHF|BUY": false,
-  "USDCHF|SELL": false
+  "USDCHF|SELL": false,
+  "EURAUD|BUY": false
  }
 }
