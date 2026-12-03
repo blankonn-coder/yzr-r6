@@ -1,4 +1,4 @@
-# Bollinger Entry (filter), 2026-12-03 04:03 UTC
+# Bollinger Entry (filter), 2026-12-03 05:03 UTC
 
 Level mingguan: high/low Senin sampai Jumat minggu sebelumnya, dari data 1 jam.
 
@@ -6,17 +6,17 @@ Level mingguan: high/low Senin sampai Jumat minggu sebelumnya, dari data 1 jam.
 
 | Pair | Waktu (1H tutup) | Harga | Support mingguan | Resisten mingguan | Sinyal | Status |
 |---|---|---|---|---|---|---|
-| AUDUSD | 2026-12-03 03:00:00+00:00 | 0.66265 | 0.65617 | 0.66832 | - | menunggu |
-| EURAUD | 2026-12-03 03:00:00+00:00 | 1.63327 | 1.64054 | 1.66751 | - | menunggu |
-| EURCAD | 2026-12-03 03:00:00+00:00 | 1.54268 | 1.55593 | 1.57542 | - | menunggu |
-| EURGBP | 2026-12-03 03:00:00+00:00 | 0.83403 | 0.83433 | 0.8393 | - | menunggu |
-| EURJPY | 2026-12-03 03:00:00+00:00 | 173.957 | 172.942 | 175.046 | - | menunggu |
-| EURNZD | 2026-12-03 03:00:00+00:00 | 2.00137 | 1.99367 | 2.01105 | BUY: 4H pantul, 1H pantul | BUY dilewati (SL 80.0 pip di luar 10-30) |
-| EURUSD | 2026-12-03 03:00:00+00:00 | 1.08213 | 1.08849 | 1.10084 | - | menunggu |
-| GBPUSD | 2026-12-03 03:00:00+00:00 | 1.29725 | 1.30115 | 1.31442 | - | menunggu |
-| NZDUSD | 2026-12-03 03:00:00+00:00 | 0.54066 | 0.5436 | 0.5506 | - | menunggu |
-| USDCAD | 2026-12-03 03:00:00+00:00 | 1.42604 | 1.4186 | 1.43845 | - | menunggu |
-| USDCHF | 2026-12-03 03:00:00+00:00 | 0.85166 | 0.82846 | 0.84407 | - | menunggu |
+| AUDUSD | 2026-12-03 04:00:00+00:00 | 0.66203 | 0.65617 | 0.66832 | - | menunggu |
+| EURAUD | 2026-12-03 04:00:00+00:00 | 1.6342 | 1.64054 | 1.66751 | BUY: 4H pantul, 1H tembus | BUY dilewati (harga tidak berada di antara level mingguan) |
+| EURCAD | 2026-12-03 04:00:00+00:00 | 1.54292 | 1.55593 | 1.57542 | - | menunggu |
+| EURGBP | 2026-12-03 04:00:00+00:00 | 0.83432 | 0.83433 | 0.8393 | - | menunggu |
+| EURJPY | 2026-12-03 04:00:00+00:00 | 174.009 | 172.942 | 175.046 | - | menunggu |
+| EURNZD | 2026-12-03 04:00:00+00:00 | 2.00299 | 1.99367 | 2.01105 | SELL: 1D pantul, 1H pantul | SELL dilewati (SL 83.6 pip di luar 10-30) |
+| EURUSD | 2026-12-03 04:00:00+00:00 | 1.0819 | 1.08849 | 1.10084 | - | menunggu |
+| GBPUSD | 2026-12-03 04:00:00+00:00 | 1.2965 | 1.30115 | 1.31442 | - | menunggu |
+| NZDUSD | 2026-12-03 04:00:00+00:00 | 0.5401 | 0.5436 | 0.5506 | - | menunggu |
+| USDCAD | 2026-12-03 04:00:00+00:00 | 1.42663 | 1.4186 | 1.43845 | - | menunggu |
+| USDCHF | 2026-12-03 04:00:00+00:00 | 0.85173 | 0.82846 | 0.84407 | - | menunggu |
 
 ## Entry aktif
 
