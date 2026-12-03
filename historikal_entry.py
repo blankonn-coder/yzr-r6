@@ -20,7 +20,7 @@ import requests
 from config import (
     BB_PERIOD, BB_STD, ER_HIST, ER_Q, ER_WIN, MAKS_CEK, MAKS_JAM, HE_COOLDOWN_JAM, OB_Q, OSC_HIST, OS_Q,
     PAIRS, PIP_TOUCH, SL_MAX, SL_MIN, TERCATAT_SIMPAN_JAM, TP_BASE, HE_TP_PEMANTAUAN,
-    HE_ARSIP, HE_REPORT, HE_STATE, HE_MAKS_PER_LEVEL, HE_HANYA_SEARAH,
+    HE_ARSIP, HE_REPORT, HE_STATE, HE_MAKS_PER_LEVEL, HE_HANYA_SEARAH, HE_LEWATI,
 )
 
 STATE = HE_STATE
@@ -68,6 +68,9 @@ def analisa(pair, h):
         label = "searah OS/OB"
     else:
         label = "netral"
+    if (tipe, arah) in HE_LEWATI:
+        return dict(pair=pair, status=f"dilewati: {tipe} {arah} (aturan dinonaktifkan)",
+                    waktu=h.index[-1], arah=arah, label=label, tipe=tipe, tren=tren)
     if HE_HANYA_SEARAH and label != "searah OS/OB":
         return dict(pair=pair, status=f"dilewati: label {label}, arah {arah}, tren {tren}",
                     waktu=h.index[-1], arah=arah, label=label, tipe=tipe, tren=tren)
@@ -213,7 +216,10 @@ def cek(state, data, now):
         if h is not None and len(h):
             pip = _pip(w["pair"])
             buy = w["arah"] == "BUY"
-            baru = h[h.index > pd.Timestamp(w["bar_terakhir"])]     # hanya bar setelah bar sumber / terakhir dinilai
+            # hanya bar yang sudah tutup (awal bar + 1 jam <= now) dan belum dinilai; bar yang sedang berjalan
+            # tidak dinilai, agar tidak terkunci dengan harga sementara
+            tutup = h.index + pd.Timedelta(hours=1) <= pd.Timestamp(now)
+            baru = h[tutup & (h.index > pd.Timestamp(w["bar_terakhir"]))]
             for ts, bar in baru.iterrows():
                 fav = (bar.high - w["entry"]) / pip if buy else (w["entry"] - bar.low) / pip
                 adv = (w["entry"] - bar.low) / pip if buy else (bar.high - w["entry"]) / pip
