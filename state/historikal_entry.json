@@ -2,29 +2,14 @@
   "aktif": [],
   "tercatat": [
     {
-      "pair": "EURGBP",
-      "arah": "SELL",
-      "bar": "2026-12-03 09:00:00+00:00"
-    },
-    {
-      "pair": "USDCAD",
-      "arah": "SELL",
-      "bar": "2026-12-03 08:00:00+00:00"
-    },
-    {
       "pair": "EURJPY",
       "arah": "BUY",
       "bar": "2026-12-03 01:00:00+00:00"
     },
     {
-      "pair": "EURNZD",
+      "pair": "USDCAD",
       "arah": "SELL",
-      "bar": "2026-12-04 00:00:00+00:00"
-    },
-    {
-      "pair": "EURUSD",
-      "arah": "BUY",
-      "bar": "2026-12-03 01:00:00+00:00"
+      "bar": "2026-12-03 08:00:00+00:00"
     },
     {
       "pair": "USDCHF",
@@ -35,11 +20,24 @@
       "pair": "EURUSD",
       "arah": "SELL",
       "bar": "2026-12-04 16:00:00+00:00"
+    },
+    {
+      "pair": "EURGBP",
+      "arah": "SELL",
+      "bar": "2026-12-03 09:00:00+00:00"
+    },
+    {
+      "pair": "EURNZD",
+      "arah": "SELL",
+      "bar": "2026-12-04 00:00:00+00:00"
+    },
+    {
+      "pair": "EURUSD",
+      "arah": "BUY",
+      "bar": "2026-12-03 01:00:00+00:00"
     }
   ],
-  "cooldown_terakhir": {
-    "EURUSD": "2026-12-04T16:03:34.339064+00:00"
-  },
+  "cooldown_terakhir": {},
   "lvl_count": {
     "EURJPY|174.243": {
       "n": 1,
