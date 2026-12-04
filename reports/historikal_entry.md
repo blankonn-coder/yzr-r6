@@ -3,7 +3,7 @@
 Tidak ada pair yang menyentuh level kemarin pada jam terakhir.
 
 Pair lain tidak menyentuh level kemarin:
-- AUDUSD: dilewati: support BUY (aturan dinonaktifkan)
+- AUDUSD: dilewati: label BERLAWANAN OS/OB (historikal entry), arah SELL, tren kuat
 - EURAUD: tidak ada sentuhan
 - EURCAD: tidak ada sentuhan
 - EURGBP: tidak ada sentuhan
@@ -11,6 +11,6 @@ Pair lain tidak menyentuh level kemarin:
 - EURNZD: tidak ada sentuhan
 - EURUSD: tidak ada sentuhan
 - GBPUSD: tidak ada sentuhan
-- NZDUSD: dilewati: support BUY (aturan dinonaktifkan)
+- NZDUSD: tidak ada sentuhan
 - USDCAD: tidak ada sentuhan
 - USDCHF: tidak ada sentuhan
