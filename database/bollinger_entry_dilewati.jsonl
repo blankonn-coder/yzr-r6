@@ -25,3 +25,5 @@
 {"waktu": "2026-12-04 16:00:00+00:00", "pair": "EURUSD", "arah": "BUY", "alasan": "harga tidak berada di antara level mingguan", "harga": 1.08436, "sl_pip": -38.3, "versi": "v10"}
 {"waktu": "2026-12-04 16:00:00+00:00", "pair": "USDCAD", "arah": "SELL", "alasan": "SL 188.8 pip di luar 10-30", "harga": 1.41987, "sl_pip": 188.8, "versi": "v10"}
 {"waktu": "2026-12-04 18:00:00+00:00", "pair": "USDCAD", "arah": "BUY", "alasan": "SL 32.6 pip di luar 10-30", "harga": 1.42156, "sl_pip": 32.6, "versi": "v10"}
+{"waktu": "2026-12-04 19:00:00+00:00", "pair": "EURUSD", "arah": "SELL", "alasan": "harga tidak berada di antara level mingguan", "harga": 1.08331, "sl_pip": 178.3, "versi": "v10"}
+{"waktu": "2026-12-04 19:00:00+00:00", "pair": "NZDUSD", "arah": "BUY", "alasan": "harga tidak berada di antara level mingguan", "harga": 0.53836, "sl_pip": -49.4, "versi": "v10"}

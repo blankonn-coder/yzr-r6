@@ -1,5 +1,42 @@
 {
- "aktif": [],
+ "aktif": [
+  {
+   "pair": "USDCAD",
+   "arah": "BUY",
+   "entry": 1.42114,
+   "sl": 1.4183,
+   "tp_mingguan": 1.43815,
+   "sl_pip": 28.4,
+   "level_mingguan": [
+    1.4186,
+    1.43845
+   ],
+   "konfirmasi": {
+    "1D": "tembus",
+    "1H": "pantul"
+   },
+   "bb": {
+    "1D": {
+     "posisi": 0.53,
+     "lebar_pip": 258.9
+    },
+    "4H": {
+     "posisi": -0.0,
+     "lebar_pip": 86.8
+    },
+    "1H": {
+     "posisi": 0.21,
+     "lebar_pip": 134.5
+    }
+   },
+   "label": "netral",
+   "bar_sinyal": "2026-12-04 19:00:00+00:00",
+   "bar_terakhir": "2026-12-04 19:00:00+00:00",
+   "harga_terakhir": 1.42114,
+   "mulai": "2026-12-04T20:03:57.981533+00:00",
+   "cek": 0
+  }
+ ],
  "kondisi": {
   "AUDUSD|BUY": false,
   "AUDUSD|SELL": false,
@@ -18,7 +55,7 @@
   "GBPUSD|SELL": false,
   "NZDUSD|BUY": false,
   "NZDUSD|SELL": false,
-  "USDCAD|BUY": false,
+  "USDCAD|BUY": true,
   "USDCAD|SELL": false,
   "USDCHF|BUY": false,
   "USDCHF|SELL": false,
