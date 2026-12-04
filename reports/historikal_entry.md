@@ -1,8 +1,6 @@
 # Historikal Entry 1 jam (belum tervalidasi, historikal entry)
 
-| Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
-|---|---|---|---|---|---|---|---|---|---|---|
-| EURUSD | 2026-12-04 17:00:00+00:00 | 1.08436 | 1.0846 | resisten | lemah | SELL | searah OS/OB | 10.0 | 10 | 32.8 |
+Tidak ada pair yang menyentuh level kemarin pada jam terakhir.
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
@@ -11,7 +9,8 @@ Pair lain tidak menyentuh level kemarin:
 - EURGBP: tidak ada sentuhan
 - EURJPY: tidak ada sentuhan
 - EURNZD: tidak ada sentuhan
+- EURUSD: tidak ada sentuhan
 - GBPUSD: tidak ada sentuhan
-- NZDUSD: dilewati: support BUY (aturan dinonaktifkan)
+- NZDUSD: tidak ada sentuhan
 - USDCAD: tidak ada sentuhan
 - USDCHF: tidak ada sentuhan

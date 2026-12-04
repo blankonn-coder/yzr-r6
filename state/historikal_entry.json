@@ -1,53 +1,6 @@
 {
-  "aktif": [
-    {
-      "pair": "EURUSD",
-      "arah": "SELL",
-      "tipe": "resisten",
-      "lvl": 1.0846,
-      "tren": "lemah",
-      "label": "searah OS/OB",
-      "bb_pos": 1.04,
-      "bb_lebar": 55.7,
-      "entry": 1.08472,
-      "sl": 1.08572,
-      "tp": 1.08372,
-      "sl_pip": 10.0,
-      "mulai": "2026-12-04T16:03:34.701543+00:00",
-      "cek": 1,
-      "bar_sumber": "2026-12-04 16:00:00+00:00",
-      "bar_terakhir": "2026-12-04 16:00:00+00:00",
-      "harga_terakhir": 1.08472,
-      "mfe": 0.0,
-      "mae": 0.0
-    }
-  ],
+  "aktif": [],
   "tercatat": [
-    {
-      "pair": "USDCHF",
-      "arah": "SELL",
-      "bar": "2026-12-03 23:00:00+00:00"
-    },
-    {
-      "pair": "USDCAD",
-      "arah": "SELL",
-      "bar": "2026-12-03 08:00:00+00:00"
-    },
-    {
-      "pair": "EURJPY",
-      "arah": "BUY",
-      "bar": "2026-12-03 01:00:00+00:00"
-    },
-    {
-      "pair": "EURNZD",
-      "arah": "SELL",
-      "bar": "2026-12-04 00:00:00+00:00"
-    },
-    {
-      "pair": "EURUSD",
-      "arah": "SELL",
-      "bar": "2026-12-04 16:00:00+00:00"
-    },
     {
       "pair": "EURGBP",
       "arah": "SELL",
@@ -57,6 +10,31 @@
       "pair": "EURUSD",
       "arah": "BUY",
       "bar": "2026-12-03 01:00:00+00:00"
+    },
+    {
+      "pair": "USDCAD",
+      "arah": "SELL",
+      "bar": "2026-12-03 08:00:00+00:00"
+    },
+    {
+      "pair": "USDCHF",
+      "arah": "SELL",
+      "bar": "2026-12-03 23:00:00+00:00"
+    },
+    {
+      "pair": "EURJPY",
+      "arah": "BUY",
+      "bar": "2026-12-03 01:00:00+00:00"
+    },
+    {
+      "pair": "EURUSD",
+      "arah": "SELL",
+      "bar": "2026-12-04 16:00:00+00:00"
+    },
+    {
+      "pair": "EURNZD",
+      "arah": "SELL",
+      "bar": "2026-12-04 00:00:00+00:00"
     }
   ],
   "cooldown_terakhir": {
