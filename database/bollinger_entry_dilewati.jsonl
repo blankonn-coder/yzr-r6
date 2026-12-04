@@ -28,3 +28,4 @@
 {"waktu": "2026-12-04 19:00:00+00:00", "pair": "EURUSD", "arah": "SELL", "alasan": "harga tidak berada di antara level mingguan", "harga": 1.08331, "sl_pip": 178.3, "versi": "v10"}
 {"waktu": "2026-12-04 19:00:00+00:00", "pair": "NZDUSD", "arah": "BUY", "alasan": "harga tidak berada di antara level mingguan", "harga": 0.53836, "sl_pip": -49.4, "versi": "v10"}
 {"waktu": "2026-12-04 20:00:00+00:00", "pair": "EURUSD", "arah": "SELL", "alasan": "harga tidak berada di antara level mingguan", "harga": 1.08331, "sl_pip": 178.3, "versi": "v10"}
+{"waktu": "2026-12-04 21:00:00+00:00", "pair": "EURUSD", "arah": "SELL", "alasan": "harga tidak berada di antara level mingguan", "harga": 1.08307, "sl_pip": 180.7, "versi": "v10"}
