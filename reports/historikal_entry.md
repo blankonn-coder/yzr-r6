@@ -2,7 +2,7 @@
 
 | Pair | Waktu (UTC) | Harga | Level | Tipe | Tren | Arah | Label | SL (pip) | TP baseline | TP ke level lawan |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EURUSD | 2026-12-04 16:00:00+00:00 | 1.08472 | 1.0846 | resisten | lemah | SELL | searah OS/OB | 10.0 | 10 | 36.4 |
+| EURUSD | 2026-12-04 17:00:00+00:00 | 1.08436 | 1.0846 | resisten | lemah | SELL | searah OS/OB | 10.0 | 10 | 32.8 |
 
 Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
