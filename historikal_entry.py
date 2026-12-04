@@ -17,10 +17,11 @@ import numpy as np
 import pandas as pd
 import requests
 
-from config import (
+from config_historikal import (
     BB_PERIOD, BB_STD, ER_HIST, ER_Q, ER_WIN, MAKS_CEK, MAKS_JAM, HE_COOLDOWN_JAM, OB_Q, OSC_HIST, OS_Q,
     PAIRS, PIP_TOUCH, SL_MAX, SL_MIN, TERCATAT_SIMPAN_JAM, TP_BASE, HE_TP_PEMANTAUAN,
     HE_ARSIP, HE_REPORT, HE_STATE, HE_MAKS_PER_LEVEL, HE_HANYA_SEARAH, HE_LEWATI,
+    VERSI_KODE, HE_DILEWATI,
 )
 
 STATE = HE_STATE
@@ -153,7 +154,43 @@ def _arsip(records, path=ARSIP):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "a", encoding="utf-8") as f:   # selalu dibuat, agar git add tidak gagal
         for r in records:
+            r = {**r, "versi": VERSI_KODE}
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+def _arsip_dilewati(records, path=HE_DILEWATI):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    kunci = set()   # satu sinyal (bar, pair, arah) hanya dicatat sekali walau run diulang
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for l in f:
+                if l.strip():
+                    r0 = json.loads(l)
+                    kunci.add((r0.get("waktu"), r0.get("pair"), r0.get("arah")))
+    with open(path, "a", encoding="utf-8") as f:
+        for r in records:
+            k = (r.get("waktu"), r.get("pair"), r.get("arah"))
+            if k in kunci:
+                continue
+            kunci.add(k)
+            r = {**r, "versi": VERSI_KODE}
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+def _catat_dilewati(hasil, hasil_note):
+    """Catat sinyal yang tidak diambil: gagal filter analisa, atau kena cooldown."""
+    rec = []
+    for r in hasil:
+        st = str(r.get("status", ""))
+        if st.startswith("dilewati"):
+            alasan = st
+        elif st == "SENTUH" and r not in hasil_note:
+            alasan = "cooldown"
+        else:
+            continue
+        rec.append({"waktu": str(r.get("waktu")), "pair": r.get("pair"), "arah": r.get("arah"),
+                    "tipe": r.get("tipe"), "label": r.get("label"), "tren": r.get("tren"), "alasan": alasan})
+    _arsip_dilewati(rec)
 
 
 def buka(state, sent, now):
@@ -368,4 +405,5 @@ def run(data, url, now=None):
         hasil.append(r or dict(pair=p, status="data tidak cukup"))
     laporan = tulis(hasil, HE_REPORT)
     hasil_note = saring_cooldown(hasil, now=now)          # pair dalam cooldown tidak dikirim ulang
+    _catat_dilewati(hasil, hasil_note)
     return [laporan, kirim_discord(url, hasil_note), jalankan(hasil, data, url, now=now)]

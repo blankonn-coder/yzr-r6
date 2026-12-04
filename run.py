@@ -1,6 +1,8 @@
 """Jalankan semua skema di config.SCHEMES. Dipanggil dari workflow: python run.py"""
 import importlib
 import os
+import sys
+import traceback
 
 import pandas as pd
 
@@ -25,10 +27,21 @@ def main():
         h = muat(p)
         if h is not None:
             data[p] = h
-    for nama in SCHEMES:
-        skema = importlib.import_module(nama)
-        for msg in skema.run(data, url):
-            print(msg)
+    gagal = []
+    # argumen opsional: python run.py historikal_entry  (kosong = semua skema di SCHEMES)
+    for nama in (sys.argv[1:] or SCHEMES):
+        # tiap skema berjalan sendiri: error di satu skema tidak menghentikan skema lain
+        try:
+            skema = importlib.import_module(nama)
+            for msg in skema.run(data, url):
+                print(msg)
+        except Exception:
+            print(f"[ERROR] skema {nama} gagal:")
+            traceback.print_exc()
+            gagal.append(nama)
+    if gagal:
+        print("Skema gagal:", ", ".join(gagal))
+        sys.exit(1)
 
 
 if __name__ == "__main__":

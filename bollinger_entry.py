@@ -25,9 +25,10 @@ import numpy as np
 import pandas as pd
 import requests
 
-from config import (
+from config_bollinger import (
     BB_PERIOD, BB_STD, BBS_ARSIP, BBS_MAKS_CEK, BBS_MAKS_JAM, BBS_PANTUL_MAKS, BBS_PANTUL_MIN,
     BBS_REPORT, BBS_SL_BUFFER, BBS_SL_MAKS, BBS_SL_MIN, BBS_STATE, BBS_TARGET_PIP,
+    BBS_DILEWATI, VERSI_KODE,
     OB_Q, OS_Q, OSC_HIST, PAIRS,
 )
 
@@ -208,6 +209,26 @@ def _arsip(records, path=BBS_ARSIP):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "a", encoding="utf-8") as f:   # selalu dibuat, agar git add tidak gagal
         for r in records:
+            r = {**r, "versi": VERSI_KODE}
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+def _arsip_dilewati(records, path=BBS_DILEWATI):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    kunci = set()   # satu sinyal (bar, pair, arah) hanya dicatat sekali walau run diulang
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for l in f:
+                if l.strip():
+                    r0 = json.loads(l)
+                    kunci.add((r0.get("waktu"), r0.get("pair"), r0.get("arah")))
+    with open(path, "a", encoding="utf-8") as f:
+        for r in records:
+            k = (r.get("waktu"), r.get("pair"), r.get("arah"))
+            if k in kunci:
+                continue
+            kunci.add(k)
+            r = {**r, "versi": VERSI_KODE}
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
 
@@ -317,7 +338,7 @@ def run(data, url, now=None):
     kondisi = state["kondisi"]
     state, selesai = _cek(state, data, now, now_ts)
     aktif_key = {(w["pair"], w["arah"]) for w in state["aktif"]}
-    baru, baris = [], []
+    baru, baris, dilewati = [], [], []
 
     for pair in PAIRS:
         h = data.get(pair)
@@ -347,13 +368,16 @@ def run(data, url, now=None):
                 continue
             if lev is None:
                 status.append(f"{arah} level mingguan tidak ada")
+                dilewati.append({"waktu": str(waktu), "pair": pair, "arah": arah, "alasan": "level mingguan tidak ada", "harga": round(harga, d)})
                 continue
             sl, tp, sl_pip, valid = _rencana(pair, arah, harga, *lev)
             if not valid:
                 status.append(f"{arah} dilewati (harga tidak berada di antara level mingguan)")
+                dilewati.append({"waktu": str(waktu), "pair": pair, "arah": arah, "alasan": "harga tidak berada di antara level mingguan", "harga": round(harga, d), "sl_pip": sl_pip})
                 continue
             if not (BBS_SL_MIN <= sl_pip <= BBS_SL_MAKS):
                 status.append(f"{arah} dilewati (SL {sl_pip} pip di luar {BBS_SL_MIN}-{BBS_SL_MAKS})")
+                dilewati.append({"waktu": str(waktu), "pair": pair, "arah": arah, "alasan": f"SL {sl_pip} pip di luar {BBS_SL_MIN}-{BBS_SL_MAKS}", "harga": round(harga, d), "sl_pip": sl_pip})
                 continue
             w = {
                 "pair": pair, "arah": arah, "entry": round(harga, d), "sl": sl,
@@ -378,6 +402,7 @@ def run(data, url, now=None):
 
     _simpan(state)
     _arsip(selesai)
+    _arsip_dilewati(dilewati)
     _tulis(baris, state["aktif"], now)
     msg = _kirim(url, baru, selesai)
     return [msg, f"Bollinger entry: {len(baru)} baru, {len(selesai)} selesai, {len(state['aktif'])} aktif"]
