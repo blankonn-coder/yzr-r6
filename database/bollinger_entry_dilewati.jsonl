@@ -5,3 +5,6 @@
 {"waktu": "2026-12-04 02:00:00+00:00", "pair": "EURGBP", "arah": "BUY", "alasan": "SL 0.8 pip di luar 10-30", "harga": 0.83411, "sl_pip": 0.8, "versi": "v10"}
 {"waktu": "2026-12-04 02:00:00+00:00", "pair": "GBPUSD", "arah": "BUY", "alasan": "harga tidak berada di antara level mingguan", "harga": 1.29604, "sl_pip": -48.1, "versi": "v10"}
 {"waktu": "2026-12-04 02:00:00+00:00", "pair": "NZDUSD", "arah": "BUY", "alasan": "harga tidak berada di antara level mingguan", "harga": 0.53859, "sl_pip": -47.1, "versi": "v10"}
+{"waktu": "2026-12-04 03:00:00+00:00", "pair": "EURGBP", "arah": "BUY", "alasan": "SL 2.8 pip di luar 10-30", "harga": 0.83431, "sl_pip": 2.8, "versi": "v10"}
+{"waktu": "2026-12-04 03:00:00+00:00", "pair": "GBPUSD", "arah": "BUY", "alasan": "harga tidak berada di antara level mingguan", "harga": 1.29616, "sl_pip": -46.9, "versi": "v10"}
+{"waktu": "2026-12-04 03:00:00+00:00", "pair": "NZDUSD", "arah": "BUY", "alasan": "harga tidak berada di antara level mingguan", "harga": 0.53929, "sl_pip": -40.1, "versi": "v10"}
