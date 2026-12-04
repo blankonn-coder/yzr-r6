@@ -19,3 +19,5 @@
 {"waktu": "2026-12-04 09:00:00+00:00", "pair": "EURCAD", "arah": "BUY", "tipe": "support", "label": "netral", "tren": "lemah", "alasan": "dilewati: support BUY (aturan dinonaktifkan)", "versi": "v10"}
 {"waktu": "2026-12-04 09:00:00+00:00", "pair": "EURGBP", "arah": "BUY", "tipe": "resisten", "label": "BERLAWANAN OS/OB (historikal entry)", "tren": "kuat", "alasan": "dilewati: label BERLAWANAN OS/OB (historikal entry), arah BUY, tren kuat", "versi": "v10"}
 {"waktu": "2026-12-04 10:00:00+00:00", "pair": "USDCAD", "arah": "SELL", "tipe": "resisten", "label": "netral", "tren": "lemah", "alasan": "dilewati: label netral, arah SELL, tren lemah", "versi": "v10"}
+{"waktu": "2026-12-04 11:00:00+00:00", "pair": "EURCAD", "arah": "BUY", "tipe": "support", "label": "netral", "tren": "lemah", "alasan": "dilewati: support BUY (aturan dinonaktifkan)", "versi": "v10"}
+{"waktu": "2026-12-04 11:00:00+00:00", "pair": "USDCAD", "arah": "SELL", "tipe": "resisten", "label": "netral", "tren": "lemah", "alasan": "dilewati: label netral, arah SELL, tren lemah", "versi": "v10"}
