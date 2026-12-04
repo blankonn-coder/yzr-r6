@@ -12,5 +12,5 @@ Pair lain tidak menyentuh level kemarin:
 - EURUSD: tidak ada sentuhan
 - GBPUSD: tidak ada sentuhan
 - NZDUSD: tidak ada sentuhan
-- USDCAD: tidak ada sentuhan
+- USDCAD: dilewati: support BUY (aturan dinonaktifkan)
 - USDCHF: tidak ada sentuhan
