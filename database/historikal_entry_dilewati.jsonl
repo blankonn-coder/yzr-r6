@@ -21,3 +21,6 @@
 {"waktu": "2026-12-04 10:00:00+00:00", "pair": "USDCAD", "arah": "SELL", "tipe": "resisten", "label": "netral", "tren": "lemah", "alasan": "dilewati: label netral, arah SELL, tren lemah", "versi": "v10"}
 {"waktu": "2026-12-04 11:00:00+00:00", "pair": "EURCAD", "arah": "BUY", "tipe": "support", "label": "netral", "tren": "lemah", "alasan": "dilewati: support BUY (aturan dinonaktifkan)", "versi": "v10"}
 {"waktu": "2026-12-04 11:00:00+00:00", "pair": "USDCAD", "arah": "SELL", "tipe": "resisten", "label": "netral", "tren": "lemah", "alasan": "dilewati: label netral, arah SELL, tren lemah", "versi": "v10"}
+{"waktu": "2026-12-04 12:00:00+00:00", "pair": "EURUSD", "arah": "BUY", "tipe": "support", "label": "netral", "tren": "lemah", "alasan": "dilewati: support BUY (aturan dinonaktifkan)", "versi": "v10"}
+{"waktu": "2026-12-04 12:00:00+00:00", "pair": "USDCAD", "arah": "SELL", "tipe": "resisten", "label": "netral", "tren": "lemah", "alasan": "dilewati: label netral, arah SELL, tren lemah", "versi": "v10"}
+{"waktu": "2026-12-04 12:00:00+00:00", "pair": "USDCHF", "arah": "SELL", "tipe": "resisten", "label": "netral", "tren": "lemah", "alasan": "dilewati: label netral, arah SELL, tren lemah", "versi": "v10"}

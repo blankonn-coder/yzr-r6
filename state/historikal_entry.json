@@ -2,6 +2,11 @@
   "aktif": [],
   "tercatat": [
     {
+      "pair": "EURUSD",
+      "arah": "BUY",
+      "bar": "2026-12-03 01:00:00+00:00"
+    },
+    {
       "pair": "USDCAD",
       "arah": "SELL",
       "bar": "2026-12-03 08:00:00+00:00"
@@ -10,11 +15,6 @@
       "pair": "EURJPY",
       "arah": "BUY",
       "bar": "2026-12-03 01:00:00+00:00"
-    },
-    {
-      "pair": "USDCHF",
-      "arah": "SELL",
-      "bar": "2026-12-03 23:00:00+00:00"
     },
     {
       "pair": "EURGBP",
@@ -27,9 +27,9 @@
       "bar": "2026-12-04 00:00:00+00:00"
     },
     {
-      "pair": "EURUSD",
-      "arah": "BUY",
-      "bar": "2026-12-03 01:00:00+00:00"
+      "pair": "USDCHF",
+      "arah": "SELL",
+      "bar": "2026-12-03 23:00:00+00:00"
     }
   ],
   "cooldown_terakhir": {},
