@@ -35,6 +35,8 @@ jobs:
           restore-keys: |
             bars-1h-
       - name: Ambil data 1 jam
+        env:
+          ARSIP_BULANAN: "1"
         run: python fetch_1h.py
       - name: Jalankan skema historikal_entry
         env:
@@ -45,10 +47,11 @@ jobs:
         run: |
           git config user.name "forex-bot"
           git config user.email "forex-bot@users.noreply.github.com"
-          git add reports/ state/ database/
+          git add reports/historikal_entry.md state/historikal_entry.json database/historikal_entry.jsonl database/historikal_entry_dilewati.jsonl
+          git add database/bars/ 2>/dev/null || true
           if git diff --cached --quiet; then echo "Tidak ada perubahan"; exit 0; fi
           git commit -m "historikal_entry $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase origin main
+          git pull --rebase origin main || { git rebase --abort || true; echo "Rebase gagal"; exit 1; }
           git push origin HEAD:main
 
   bollinger:
@@ -71,6 +74,8 @@ jobs:
           restore-keys: |
             bars-1h-
       - name: Ambil data 1 jam
+        env:
+          ARSIP_BULANAN: "0"
         run: python fetch_1h.py
       - name: Jalankan skema bollinger_entry
         env:
@@ -81,8 +86,8 @@ jobs:
         run: |
           git config user.name "forex-bot"
           git config user.email "forex-bot@users.noreply.github.com"
-          git add reports/ state/ database/
+          git add reports/bollinger_entry.md state/bollinger_entry.json database/bollinger_entry.jsonl database/bollinger_entry_dilewati.jsonl
           if git diff --cached --quiet; then echo "Tidak ada perubahan"; exit 0; fi
           git commit -m "bollinger_entry $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase origin main
+          git pull --rebase origin main || { git rebase --abort || true; echo "Rebase gagal"; exit 1; }
           git push origin HEAD:main
