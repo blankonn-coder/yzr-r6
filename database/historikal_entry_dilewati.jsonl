@@ -26,3 +26,4 @@
 {"waktu": "2026-12-04 12:00:00+00:00", "pair": "USDCHF", "arah": "SELL", "tipe": "resisten", "label": "netral", "tren": "lemah", "alasan": "dilewati: label netral, arah SELL, tren lemah", "versi": "v10"}
 {"waktu": "2026-12-04 13:00:00+00:00", "pair": "GBPUSD", "arah": "BUY", "tipe": "support", "label": "netral", "tren": "lemah", "alasan": "dilewati: support BUY (aturan dinonaktifkan)", "versi": "v10"}
 {"waktu": "2026-12-04 14:00:00+00:00", "pair": "NZDUSD", "arah": "BUY", "tipe": "support", "label": "netral", "tren": "lemah", "alasan": "dilewati: support BUY (aturan dinonaktifkan)", "versi": "v10"}
+{"waktu": "2026-12-04 16:00:00+00:00", "pair": "NZDUSD", "arah": "BUY", "tipe": "support", "label": "netral", "tren": "lemah", "alasan": "dilewati: support BUY (aturan dinonaktifkan)", "versi": "v10"}
