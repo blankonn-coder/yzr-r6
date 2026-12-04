@@ -15,3 +15,4 @@
 {"waktu": "2026-12-04 11:00:00+00:00", "pair": "EURNZD", "arah": "SELL", "alasan": "SL 4.9 pip di luar 10-30", "harga": 2.01086, "sl_pip": 4.9, "versi": "v10"}
 {"waktu": "2026-12-04 12:00:00+00:00", "pair": "EURNZD", "arah": "SELL", "alasan": "SL 7.1 pip di luar 10-30", "harga": 2.01064, "sl_pip": 7.1, "versi": "v10"}
 {"waktu": "2026-12-04 13:00:00+00:00", "pair": "EURNZD", "arah": "SELL", "alasan": "SL 2.5 pip di luar 10-30", "harga": 2.0111, "sl_pip": 2.5, "versi": "v10"}
+{"waktu": "2026-12-04 14:00:00+00:00", "pair": "EURNZD", "arah": "SELL", "alasan": "harga tidak berada di antara level mingguan", "harga": 2.01252, "sl_pip": -11.7, "versi": "v10"}
