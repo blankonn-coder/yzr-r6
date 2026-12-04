@@ -89,7 +89,8 @@ def main():
         gabung = baru if not sambung else pd.concat([lama, baru])
         gabung = gabung[~gabung.index.duplicated(keep="last")].sort_index()
         gabung.to_csv(f)
-        arsipkan_bulanan(p, gabung, datetime.now(timezone.utc))
+        if os.environ.get("ARSIP_BULANAN") == "1":   # hanya job historikal yang menulis arsip bar
+            arsipkan_bulanan(p, gabung, datetime.now(timezone.utc))
         berhasil += 1
         print(p, len(gabung), gabung.index.max())
     if gagal:
