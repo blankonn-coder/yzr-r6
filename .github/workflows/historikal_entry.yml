@@ -1,8 +1,9 @@
-name: Historikal Entry
+name: Forex Scanner
 
-# Dipicu oleh cron-job.org (repository_dispatch, tipe forex-scanner).
-# Atur jadwal di cron-job.org: disarankan 1 jam sekali (menit ke-5). Semua skema di config.SCHEMES dijalankan.
-# Trigger schedule tidak dipakai agar tidak ada run ganda.
+# Dipicu oleh cron-job.org (repository_dispatch, tipe forex-scanner), disarankan 1 jam sekali (menit ke-5).
+# Dua job terpisah: historikal dan bollinger. Data 1 jam disimpan di cache GitHub Actions dan hanya
+# diperbarui (7 hari terakhir) tiap run, jadi cepat. Harga tetap segar. Punya batas waktu dan commit sendiri.
+# Bollinger menunggu historikal selesai (atau gagal/timeout) agar commit tidak bentrok.
 on:
   repository_dispatch:
     types: [forex-scanner]
@@ -12,32 +13,76 @@ permissions:
   contents: write
 
 concurrency:
-  group: historikal-entry-1jam
+  group: forex-scanner-1jam
   cancel-in-progress: false
 
 jobs:
-  run:
+  historikal:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: pip
       - run: pip install -r requirements.txt
+      - name: Pulihkan data 1 jam dari cache
+        uses: actions/cache@v4
+        with:
+          path: data/1h
+          key: bars-1h-${{ github.run_id }}
+          restore-keys: |
+            bars-1h-
       - name: Ambil data 1 jam
         run: python fetch_1h.py
-      - name: Jalankan semua skema
+      - name: Jalankan skema historikal_entry
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python run.py
-      - name: Commit hasil
+        run: python run.py historikal_entry
+      - name: Commit hasil historikal_entry
         if: always()
         run: |
           git config user.name "forex-bot"
           git config user.email "forex-bot@users.noreply.github.com"
           git add reports/ state/ database/
           if git diff --cached --quiet; then echo "Tidak ada perubahan"; exit 0; fi
-          git commit -m "skema $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -m "historikal_entry $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  bollinger:
+    needs: historikal
+    if: always()   # jalan walau job sebelumnya gagal atau timeout
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Pulihkan data 1 jam dari cache
+        uses: actions/cache@v4
+        with:
+          path: data/1h
+          key: bars-1h-${{ github.run_id }}
+          restore-keys: |
+            bars-1h-
+      - name: Ambil data 1 jam
+        run: python fetch_1h.py
+      - name: Jalankan skema bollinger_entry
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python run.py bollinger_entry
+      - name: Commit hasil bollinger_entry
+        if: always()
+        run: |
+          git config user.name "forex-bot"
+          git config user.email "forex-bot@users.noreply.github.com"
+          git add reports/ state/ database/
+          if git diff --cached --quiet; then echo "Tidak ada perubahan"; exit 0; fi
+          git commit -m "bollinger_entry $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase origin main
           git push origin HEAD:main
