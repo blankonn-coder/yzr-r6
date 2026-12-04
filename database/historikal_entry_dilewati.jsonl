@@ -1,3 +1,4 @@
 {"waktu": "2026-12-04 00:00:00+00:00", "pair": "EURNZD", "arah": "BUY", "tipe": "resisten", "label": "netral", "tren": "kuat", "alasan": "dilewati: label netral, arah BUY, tren kuat", "versi": "v10"}
 {"waktu": "2026-12-04 00:00:00+00:00", "pair": "NZDUSD", "arah": "SELL", "tipe": "support", "label": "BERLAWANAN OS/OB (historikal entry)", "tren": "kuat", "alasan": "dilewati: label BERLAWANAN OS/OB (historikal entry), arah SELL, tren kuat", "versi": "v10"}
 {"waktu": "2026-12-04 00:00:00+00:00", "pair": "USDCHF", "arah": "SELL", "tipe": "resisten", "label": "netral", "tren": "lemah", "alasan": "dilewati: label netral, arah SELL, tren lemah", "versi": "v10"}
+{"waktu": "2026-12-04 00:00:00+00:00", "pair": "NZDUSD", "arah": "BUY", "tipe": "support", "label": "searah OS/OB", "tren": "lemah", "alasan": "dilewati: support BUY (aturan dinonaktifkan)", "versi": "v10"}
