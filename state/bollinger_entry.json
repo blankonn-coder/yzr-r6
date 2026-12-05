@@ -31,14 +31,14 @@
    },
    "label": "netral",
    "bar_sinyal": "2026-12-04 22:00:00+00:00",
-   "bar_terakhir": "2026-12-04 22:00:00+00:00",
+   "bar_terakhir": "2026-12-04 23:00:00+00:00",
    "harga_terakhir": 0.65859,
    "mulai": "2026-12-04T23:04:08.469137+00:00",
-   "cek": 0
+   "cek": 1
   }
  ],
  "kondisi": {
-  "AUDUSD|BUY": true,
+  "AUDUSD|BUY": false,
   "AUDUSD|SELL": false,
   "EURAUD|SELL": false,
   "EURCAD|BUY": false,
@@ -55,7 +55,7 @@
   "GBPUSD|SELL": false,
   "NZDUSD|BUY": false,
   "NZDUSD|SELL": false,
-  "USDCAD|BUY": true,
+  "USDCAD|BUY": false,
   "USDCAD|SELL": false,
   "USDCHF|BUY": false,
   "USDCHF|SELL": false,
