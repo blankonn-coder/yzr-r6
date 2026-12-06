@@ -1,4 +1,4 @@
-# Bollinger Entry (filter), 2026-12-05 23:03 UTC
+# Bollinger Entry (filter), 2026-12-06 00:03 UTC
 
 Level mingguan: high/low Senin sampai Jumat minggu sebelumnya, dari data 1 jam.
 
@@ -20,6 +20,4 @@ Level mingguan: high/low Senin sampai Jumat minggu sebelumnya, dari data 1 jam.
 
 ## Entry aktif
 
-| Pair | Arah | Entry | SL | TP mingguan | Konfirmasi | Mulai | Cek |
-|---|---|---|---|---|---|---|---|
-| AUDUSD | BUY | 0.65859 | 0.65587 | 0.66802 | 4H pantul, 1H tembus | 2026-12-04T23:04 | 1 |
+Tidak ada.
