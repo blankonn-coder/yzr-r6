@@ -1,4 +1,4 @@
-# Bollinger Entry (filter), 2026-12-06 23:04 UTC
+# Bollinger Entry (filter), 2026-12-07 00:03 UTC
 
 Level mingguan: high/low Senin sampai Jumat minggu sebelumnya, dari data 1 jam.
 
