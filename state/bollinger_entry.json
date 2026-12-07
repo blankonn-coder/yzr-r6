@@ -1,5 +1,42 @@
 {
- "aktif": [],
+ "aktif": [
+  {
+   "pair": "NZDUSD",
+   "arah": "BUY",
+   "entry": 0.53801,
+   "sl": 0.53607,
+   "tp_mingguan": 0.546,
+   "sl_pip": 19.4,
+   "level_mingguan": [
+    0.53637,
+    0.5463
+   ],
+   "konfirmasi": {
+    "4H": "pantul",
+    "1H": "tembus"
+   },
+   "bb": {
+    "1D": {
+     "posisi": 0.1,
+     "lebar_pip": 263.4
+    },
+    "4H": {
+     "posisi": 0.22,
+     "lebar_pip": 86.2
+    },
+    "1H": {
+     "posisi": 0.51,
+     "lebar_pip": 27.3
+    }
+   },
+   "label": "netral",
+   "bar_sinyal": "2026-12-07 03:00:00+00:00",
+   "bar_terakhir": "2026-12-07 03:00:00+00:00",
+   "harga_terakhir": 0.53801,
+   "mulai": "2026-12-07T04:04:02.832025+00:00",
+   "cek": 0
+  }
+ ],
  "kondisi": {
   "AUDUSD|BUY": false,
   "AUDUSD|SELL": false,
@@ -16,7 +53,7 @@
   "EURUSD|SELL": false,
   "GBPUSD|BUY": false,
   "GBPUSD|SELL": false,
-  "NZDUSD|BUY": false,
+  "NZDUSD|BUY": true,
   "NZDUSD|SELL": false,
   "USDCAD|BUY": false,
   "USDCAD|SELL": false,
