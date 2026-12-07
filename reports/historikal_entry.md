@@ -6,7 +6,7 @@ Pair lain tidak menyentuh level kemarin:
 - AUDUSD: tidak ada sentuhan
 - EURAUD: tidak ada sentuhan
 - EURCAD: tidak ada sentuhan
-- EURGBP: dilewati: support BUY (aturan dinonaktifkan)
+- EURGBP: tidak ada sentuhan
 - EURJPY: tidak ada sentuhan
 - EURNZD: tidak ada sentuhan
 - EURUSD: tidak ada sentuhan
