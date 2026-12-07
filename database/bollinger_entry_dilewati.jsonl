@@ -34,3 +34,5 @@
 {"waktu": "2026-12-07 00:00:00+00:00", "pair": "USDCAD", "arah": "SELL", "alasan": "SL 71.2 pip di luar 10-30", "harga": 1.42238, "sl_pip": 71.2, "versi": "v10"}
 {"waktu": "2026-12-07 01:00:00+00:00", "pair": "EURCAD", "arah": "BUY", "alasan": "SL 33.9 pip di luar 10-30", "harga": 1.53998, "sl_pip": 33.9, "versi": "v10"}
 {"waktu": "2026-12-07 01:00:00+00:00", "pair": "USDCAD", "arah": "SELL", "alasan": "SL 65.0 pip di luar 10-30", "harga": 1.423, "sl_pip": 65.0, "versi": "v10"}
+{"waktu": "2026-12-07 02:00:00+00:00", "pair": "EURCAD", "arah": "BUY", "alasan": "SL 32.8 pip di luar 10-30", "harga": 1.53987, "sl_pip": 32.8, "versi": "v10"}
+{"waktu": "2026-12-07 02:00:00+00:00", "pair": "USDCAD", "arah": "SELL", "alasan": "SL 59.4 pip di luar 10-30", "harga": 1.42356, "sl_pip": 59.4, "versi": "v10"}
